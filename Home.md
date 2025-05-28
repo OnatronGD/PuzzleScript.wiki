@@ -8,4 +8,12 @@ Features added:
 
 Some features I might add in the future:
 * Expanding on the functionality of key_repeat_interval_start (as mentioned before)
-* A "settings" section for projects that allows you to specify settings that the user can change and that you can then reference in rules, as well as (when playing the game) a settings menu that includes whatever settings you specify
+* Settings menu
+  * Possible settings:
+    * Mobile control style - maybe separate settings for movement controls (swipe, joystick, d-pad) and other non-mute-button controls (toggleable menu, individual buttons, maybe gestures of some sort)
+    * Control rebinding
+    * Ask for confirmation before going back to menu? (something like "Are you sure you want to exit? Progress since the last level/checkpoint will be lost. [Yes/No]")
+    * Undo a restart? [Yes/No]
+* A settings section for projects that lets you add settings to the settings menu and reference them in rules
+* Make the controls listed on the title screen change depending on input method (keyboard vs. controller), and whether or not you're on mobile
+  * If I implement control rebinding, that should also affect the displayed controls
