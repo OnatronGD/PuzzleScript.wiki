@@ -7,8 +7,6 @@ Features added:
 * **key_repeat_interval_start**: Can be set in a project's prelude. If set, this will override key_repeat_interval for the first input in a set of repeated presses sent to the game. (I plan to expand on this feature eventually, allowing for things like slowly making presses sent to the game speed up as you hold a button or making the key repeat interval change again after, say, 10 repeated presses are sent to the game. No promises, though!)
 
 Some features I might add in the future:
-* Easy way to briefly display/change a sprite without adding an undo event (e.g. for visual feedback on failure to move)
-  * \+ an accompanying prelude option ("**feedback_sprite_interval**"?) that determines how long these feedback sprites will be displayed for
 * Expanding on the functionality of **key_repeat_interval_start** (as mentioned before)
 * Settings menu
   * Possible settings:
