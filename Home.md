@@ -13,6 +13,8 @@ Some features I might add in the future:
     * The player can't interrupt the animation - the full thing will always play before further input is allowed.
     * For move fail animations done with this, the player can hold a movement key to repeatedly play the animation, but I want it to interrupt player input. (This could be fixed with a different feature, though, like a keyword that makes a rule interrupt player input when it's applied)
     * I might not want the time a feedback sprite is displayed to depend on **again_interval**.
+* A way to display sprites from the OBJECTS section of your project in text (e.g. in a message)
+  * Would probably use something similar to rule syntax (object names in square brackets, "|" character indicates that the next objects should be placed on the next 'tile')
 * Expanding on the functionality of **key_repeat_interval_start** (as mentioned before)
 * Settings menu
   * Possible settings:
