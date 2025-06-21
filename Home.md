@@ -15,6 +15,7 @@ Some features I might add in the future:
     * I might not want the time a feedback sprite is displayed to depend on **again_interval**.
 * A way to display sprites from the OBJECTS section of your project in text (e.g. in a message)
   * Would probably use something similar to rule syntax (object names in square brackets, "|" character indicates that the next objects should be placed on the next 'tile')
+  * https://github.com/increpare/PuzzleScript/issues/523 <- came up with idea before seeing this, but part of it is basically what I'm talking about. (I probably wouldn't want to limit it to just messages, though - e.g. should also allow embedding sprites in title and author fields.)
 * Expanding on the functionality of **key_repeat_interval_start** (as mentioned before)
 * Settings menu
   * Possible settings:
